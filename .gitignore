@@ -1,0 +1,53 @@
+# Scala/SBT
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.bloop/
+.scala-build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Compiled
+*.class
+*.jar
+*.war
+*.ear
+
+# Package files
+*.gz
+*.tar
+*.zip
+
+# Test artifacts
+test-output/
+
+# Docker
+docker/data/
+
+# Environment
+.env
+.env.local
+*.env
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*~
